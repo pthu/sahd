@@ -133,6 +133,10 @@ in LXX<sup><small>Ant</small></sup>.[^1]
 For the abbreviations see the 
 <a href="/store/abbreviations/">List of Abbreviations</a>.
 
+<div style="padding-left: 22px; text-indent: -22px;">
+De Hoop & Sanders 2026 <br>
+Raymond de Hoop, Paul Sanders, ‘Four Cooking Vessels in 1Samuel 2:14’, <i>ZAW</i> 138(4):537–544.
+</div>
 
 
 

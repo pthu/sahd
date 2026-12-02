@@ -327,6 +327,12 @@ Frank M. Cross, Donald W. Parry, and Richard J. Saley,
 </div>-->
 
 <div style="padding-left: 22px; text-indent: -22px;">
+De Hoop & Sanders 2026 <br>
+Raymond de Hoop, Paul Sanders, ‘Four Cooking Vessels in 1Samuel 2:14’, <i>ZAW</i> 138(4):537–544.
+</div>
+
+
+<div style="padding-left: 22px; text-indent: -22px;">
 De Moor 1970a <br>
 Johannes C. de Moor, ‘The Semitic Pantheon of Ugarit’, <i>UF</i> 2:187–28.
 </div>
