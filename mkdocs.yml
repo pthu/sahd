@@ -15,6 +15,7 @@ nav:
                 - אוּרִים וְתֻמִּים - Urim Thummim: words/2urim_wthummim.md
                 - אָזֵן - equipment: words/2azen.md
                 - אַח - brazier: words/2ach.md
+                - אָלָה - oath: words/2amah.md
                 - אָמָה - female servant: words/2amah.md
                 - אָמֹץ - reddish-white: words/2amots.md
                 - אַמְתַּחַת - sack: words/2amthachath.md
@@ -22,7 +23,6 @@ nav:
                 - אַרְגַּז - box: words/2argaz.md
                 - אַרְגָּמָן - bright purple: words/2argaman.md
                 - ארר - to curse: words/2-r-r.md
-                - אָלָה - curse: words/2alah.md
             - ב:
                 - בַּד - pole: words/bad_2.md
                 - בֶּקַע - beka: words/beqa3.md
@@ -151,8 +151,8 @@ nav:
                 - צַחַר - white ?: words/tsachar.md
                 - צָחֹר - light grey: words/tsachor.md
                 - צלה - to roast: words/ts-l-h.md
-                - ְלֹחִית - bowl ?: words/tslochith.md
-                - ַלַּחַת - bowl: words/tsallachath.md
+                - צְלֹחִית - bowl ?: words/tslochith.md
+                - צַלַּחַת - bowl: words/tsallachath.md
                 - צִפֹּרֶן - nail: words/tsipporen.md
                 - צְרוֹר - pouch: words/tsror_1.md
             - ק:
@@ -268,6 +268,7 @@ nav:
     - Editorial board:
             - Marilyn Burton: editorial_board/marilyn_burton.md
             - Raymond de Hoop: editorial_board/raymond_de_hoop.md
+            - Josef Forsling: editorial_board/josef_forsling.md
             - Marjo Korpel: editorial_board/marjo_korpel.md
             - Alessandra Pecchioli: editorial_board/alessandra_pecchioli.md
             - Kurtis Peters: editorial_board/kurtis_peters.md
