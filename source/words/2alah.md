@@ -6,10 +6,10 @@ title: curse, oath, agreement
 semantic_fields: cursing, commitment   
 contributors: james_k._aitken   
 first_published: 2026-08-06  
-last_update: 2026-08-31 (Paul Sanders, Pieter Camfferman) 
+last_update: 2026-11-30 (Paul Sanders, Pieter Camfferman) 
 update_info:    
 contributors_footnote:     
-additional_info: (WORK IN PROGRESS)   
+additional_info:    
 shebanq_id: 
 
 ---
@@ -18,8 +18,8 @@ shebanq_id:
 ## Introduction
 
 Grammatical type: noun fem.   
-Occurrences: 36 HB (14/13/9); 1x Sir. 
-<!--187x Qum; 1x Inscr. (Total: )-->
+Occurrences: 36 HB (14/13/9); 1x Sir; 
+9X Qum; 0x Inscr. (Total: 46)
 
 
 * Torah: Gen 24:41 (2x); 26:28; Lev 5:1; Num 5:21 (2x), 23, 27; Deut 29:11, 13, 18, 19, 20; 30:7;
@@ -30,8 +30,11 @@ Occurrences: 36 HB (14/13/9); 1x Sir.
 
 * Sira: 41:19<sup><small>B,Mas</small></sup>; 
 
-* Qumran: <i>will be added</i> 
+* Qumran: 
+CD-A I:17 (= 4Q266 fr 2.i:20); IX:12; XV:2, 3; 1QS II:16; V:12; 4Q504 (4QDibHam<sup>a</sup>) fr 26:8; 4Q509 (PrFetes<sup>c</sup>) fr 5-6.ii:5; PAM 43:695 fr 3.
+
 <!--
+Gedrukte band:
 CD 1:17 (=4Q266 2 i 20, <span dir=”rtl”>לות ברית</span>[<span dir=”rtl”>א</span>; 9:12 (= 4Q270 6 iv 3 [restored]); 15:2, 3; 1QS 2:16; 5:12; 4Q504 (DibHam<sup>a</sup>) 26:8; 4Q509 (PrFetes<sup>c</sup>) ii 5-6 5; PAM 43:695 3.
 -->
 
@@ -43,11 +46,12 @@ CD 1:17 (=4Q266 2 i 20, <span dir=”rtl”>לות ברית</span>[<span dir=�
 
 <!--
 <b>A.2</b> Although <span dir=”rtl”>אָלוֺת</span> at Hos 10:4 has been taken by the LXX as a noun (προφάσεις), the majority of commentators read it as an infinitive absolute, rhyming with <span dir=”rtl”>כָּרֹת</span> in the next phrase (<i>E.g.</i>, Andersen and Freedman 1980:554). It is accordingly discussed under the verb <span dir=”rtl”>אָלָה</span> I. On the form see <span dir=”rtl”>אָלָה</span> I, Formal Characteristics A.2.
-<b>A.3</b> The unidentified fragment PAM 43:695 3 only contains the words <span dir=”rtl”> לאלה לכל</span>, which might be an instance of the noun <span dir=”rtl”>אָלָה</span>, as suggested by Pike and Skinner (2001:257), but it is not beyond doubt. Although the letter combination <span dir=”rtl”>אלה</span> is also preserved in PAM 43:696 61:1, it has been suggested that this is a fragment of Ps 42:5 (So Pike and Skinner 2001:264), and therefore that the word is <span dir=”rtl”> אֵלֶּה</span> ‘these’. It is also not possible to determine from the few remaining letters which word we have at 4Q418 303:3.
+<b>A.3</b> The unidentified fragment PAM 43:695 fr 3 only contains the words <span dir=”rtl”>לאלה לכל</span>, which might be an instance of the noun <span dir=”rtl”>אָלָה</span>, as suggested by Pike and Skinner (2001:257), but it is not beyond doubt. Although the letter combination <span dir=”rtl”>אלה</span> is also preserved in PAM 43:696 61:1, it has been suggested that this is a fragment of Ps 42:5 (So Pike and Skinner 2001:264), and therefore that the word is <span dir=”rtl”> אֵלֶּה</span> ‘these’. It is also not possible to determine from the few remaining letters which word we have at 4Q418 303:3.
 <b>A.4</b> The letters <span dir=”rtl”>אלה</span> at 4Q284a 1:3 have been translated by the editor as ‘these’ (<i>i.e.</i>, <span dir=”rtl”> אֵלֶּה</span>) (Baumgarten in Baumgarten <i>et al.</i> 1999:132), which seems to be a likely interpretation in the context, although in the concordance of the Discoveries in the Judaean Desert volume it has been vocalised as <span dir=”rtl”>אָלָה</span> (Baumgarten <i>et al.</i> 1999:159).
 -->
 
 <b>B.1</b> According to Wildberger (1978:914), Ehrlich found the idea of an all-consuming curse at Isa 24:6 ‘entschieden unhebräisch’, and, therefore, vocalized and emended the MT <span dir=”rtl”> על־כן אלה</span> to <span dir=”rtl”>עַל כָּל־אֵלֶּה</span>, ‘on account of all this’ (cf. Pesh). Wildberger rightly notes that it is not such an alien concept and the verse need not be emended.  
+
 <b>B.2</b> Although some Hebrew mss, the LXX and the Pesh have understood <span dir=”rtl”>אָלָה</span> at Jer 23:10 to denote <span dir=”rtl”>אֵלֶּה</span>, ‘these’, the noun <span dir=”rtl”>אָלָה</span> is intelligible in the context. Elsewhere the LXX and Pesh have both misread <span dir=”rtl”>אָלָה</span> as <span dir=”rtl”>אֵלֶּה</span>.
 
 <!--
@@ -153,7 +157,7 @@ In Tg<small><sup>N</sup></small> these are the important deviations from Tg<smal
 
 
 
-<b>For this entry, see James K. Aitken, <i>The Semantics of Blessing and Cursing in Ancient Hebrew</i> (2007), 36-63 (<a href="/store/printed_publications/">Printed publications</a>).</b>
+<b>For this entry, see James K. Aitken, <i>The Semantics of Blessing and Cursing in Ancient Hebrew</i> (2007), 56-63 (<a href="/store/printed_publications/">Printed publications</a>).</b>
 
 
 
