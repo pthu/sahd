@@ -540,11 +540,11 @@ Jer 18:8,10; Joel 2:13; Amos 7:3,6; Jon 3:10; 4:2; Zech 8:14.
 Ps 110:4.
 
 
-ܡܠܟ (*mlāk*), *Ethpe.* ‘to take counsel’:[^44]
+ܡܠܟ (*mlāk*), *Ethpeel* ‘to take counsel’:[^44]
  1 Sam 15:29(1,2).
 
 
-ܢܘܚ (*nūḥ*), *Ethpe.* ‘to rest’:[^45]
+ܢܘܚ (*nūḥ*), *Ethpeel* ‘to rest’:[^45]
 Jer 26:13,19. 
 
 
@@ -552,7 +552,7 @@ Jer 26:13,19.
 Job 42:6.
 
 
-ܦܪܥ (*pra'*), *Ethpe.* ‘to be avenged’,'to receive’:[^47]
+ܦܪܥ (*pra'*), *Ethpeel* ‘to be avenged’,'to receive’:[^47]
 Isa 1:24.
 
 
@@ -630,7 +630,7 @@ Deut 32:36;  Ezek 5:13; Ps 119:52; 135:14.
 Gen 27:42. 
 
 
-ܡܠܟ (*mlāk*), *Ethpe.* ‘to take counsel’:[^61]
+ܡܠܟ (*mlāk*), *Ethpeel* ‘to take counsel’:[^61]
 Num 23:19.
 
 

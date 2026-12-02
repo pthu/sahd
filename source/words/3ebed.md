@@ -55,6 +55,11 @@ Neh 1:6 (2x), 7, 8, 10, 11 (3x); 2:5, 10, 19, 20; 5:5; 7:57, 60, 67; 9:10, 14, 3
 ### Text Doubtful
 
 <b>A.1</b> 
+HIER BESPREKEN ECCL 9:1:
+GEEN REDEN OM HET ALS EBED OP TE VATTEN. ALLEEN TG DEED HET KENNELIJK ZO:
+TLMYDYHWN
+KIM VAT HET TEN ONRECHTE WEL OP ALS EBED.
+
 
 
 
@@ -65,11 +70,6 @@ The etymology of <span dir="rtl">אָמָה</span> is
 
 ## 2. Formal Characteristics
 
-<b>A.1</b> 
-PLURAL WITH HE:   
-abs: Gen 31:33; 2 Sam 6:22;   
-cnstr without suff: 2 Sam 6:20;   
-suff:  Gen 20:17; Deut 12:12; Nah 2:8; Job 19:15; Ezra 2:65; Neh 7:67; 4Q215 fr1_3:2.  
 
 ##<span id="Syn">3. Syntagmatics</span> 
 
@@ -120,7 +120,8 @@ The following survey of Greek renderings of <span dir="rtl">עֶבֶד</span> is
 
 
 <b>A.1</b> 
-During the transmission of the LXX, certain Greek renderings of <span dir="rtl">עֶבֶד</span> were replaced by other Greek renderings, as will be shown in the following paragraphs. There are solid reasons to assume that in general LXX<sup><small>Ant</small></sup> is closer to the original Greek translation than the text of LXX<sup><small>B</small></sup>, especially in the Greek translation of 2 Sam 10:1 to 1 Kgs 2:11, and of 1 Kgs 22 to 2 Kgs 25.[^13] The text of the latter two sections in LXX<sup><small>B</small></sup> results from a revision of the so-called <i>kaige</i> type (Kreuzer 2017:349-350).
+During the transmission of the LXX, certain Greek renderings of <span dir="rtl">עֶבֶד</span> were replaced by other Greek renderings, as will be shown in the following paragraphs; see also Kim 2010 (with some inaccuracies).
+There are solid reasons to assume that in general LXX<sup><small>Ant</small></sup> is closer to the original Greek translation than the text of LXX<sup><small>B</small></sup>, especially in the Greek translation of 2 Sam 10:1 to 1 Kgs 2:11, and of 1 Kgs 22 to 2 Kgs 25.[^13] The text of the latter two sections in LXX<sup><small>B</small></sup> results from a revision of the so-called <i>kaige</i> type (Kreuzer 2017:349-350).
 
 <b>A.2</b> 
 In the following cases, LXX<sup><small>Ant</small></sup> reads a form of δοῦλος instead of a form of παῖς:
@@ -300,6 +301,12 @@ Natalio Fernández Marcos, José Ramón Busto Saiz,
 <i>El texto antioqueno de la Biblia griega</i>, III: <i>1-2 Crónicas</i> (TECC 60), Madrid: Instituto de Filología, C.S.I.C.
 </div>
 
+<div style="padding-left: 22px; text-indent: -22px;">
+Kim 2010 <br>
+Jong-Hoon Kim,
+‘Die Wiedergabe von <span dir="rtl">עבד</span> mit δοῦλος oder παῖς in der Septuaginta der Samuel- und Königebücher’,
+in <i>Die Septuaginta - Texte, Theologien, Einflüsse: 2. Internationale Fachtagung veranstaltet von Septuaginta Deutsch (LXX.D), Wuppertal 23. - 27.7.2008</i>, Tübingen: Mohr Siebeck, 391-403.
+</div>
 
 <div style="padding-left: 22px; text-indent: -22px;">
 Kreuzer 2017 <br>

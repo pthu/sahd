@@ -34,12 +34,19 @@ Occurrences: 2x HB (0/2/0); 0x Sir; 0x Qum; 0x Inscr.  (Total: 2)
 * <span dir="rtl">קַלַּחַת</span>, ‘pot, cauldron’; 
 * <span dir="rtl">פָּרוּר</span>, ‘cooking-pot (ceramic or metal)’.
 
-The critical apparatus of <i>BHS</i> does not refer to any variants with respect to the reading <span dir="rtl">קַלַּחַת</span>,
-nor with respect to the other three vessels in the phrase. 
-With reference to LXX and 4QSam<small><sup>a</sup></small> (see A.2, A.3)
+The critical apparatus of <i>BHS</i> does not refer to any variants regarding the reading <span dir="rtl">קַלַּחַת</span>,
+nor regarding the other three terms for vessels in the phrase.
+With reference to the shorter lists in
+4QSam<small><sup>a</sup></small> and the LXX,
 Parry (2006) argued that <span dir="rtl">קַלַּחַת</span> was not part of the oldest version of the text. 
-However, MT is supported by Pesh, Tg<sup><small>J</small></sup>, and Vg, which also list four cooking vessels. 
+The list in most manuscripts of the LXX includes only three vessels
+(see <a href="#AVA1">Ancient Versions A.1</a>). The list in 4QSam<small><sup>a</sup></small> apparently mentions 
+only two vessels: <span dir="rtl">בסיר או בׄפ̊רור̊</span> (col. III line 4), with the end of the preceding line reconstructed as \[<span dir="rtl"> בידו והכה</span>] (DJD XVII, 39). 
+The first vessel mentioned in 
+4QSam<small><sup>a</sup></small> is <span dir="rtl">סיר</span>, which does not occur in MT. 
+The MT is supported by Pesh, Tg<sup><small>J</small></sup>, and Vg, which also list four cooking vessels. 
 
+<!--
 <a id="TDA2"></a>
 <b>A.2</b> Most of the manuscripts of LXX mention only three cooking vessels, in the accusative, each with its own characteristics:
 
@@ -59,10 +66,7 @@ In the LXX all the earlier occurrences of λουτήρ represent Heb. <span di
 The reading εἰς το λουτῆρα in LXX<sup><small>A</small></sup> seems to be a later addition in the LXX tradition, inserted to bring the Greek text more into conformity with MT. Instead, it may also have been part of the original text and have been omitted later, since a λουτήρ, ‘washing-tub’, was not suitable for cooking meat.
 
 <a id="TDA3"></a>
-<b>A.3</b> 4QSam<small><sup>a</sup></small> apparently mentions 
-only two vessels: <span dir="rtl">בסיר או בׄפ̊רור̊</span> (col. III line 4), with the end of the preceding line reconstructed as \[<span dir="rtl"> בידו והכה</span>] (DJD XVII, 39). 
-The first vessel mentioned in 
-4QSam<small><sup>a</sup></small> is <span dir="rtl">סיר</span>, which does not occur in MT. According to the editors of 4QSam<sup><small>a</small></sup>, the reading <span dir="rtl">סיר</span> in 4QSam<sup><small>a</small></sup> is certainly original, because the word λέβης, ‘cauldron’, the first in the list in
+<b>A.3</b> 4QSam<small><sup>a</sup></small> According to the editors of 4QSam<sup><small>a</small></sup>, the reading <span dir="rtl">סיר</span> in 4QSam<sup><small>a</small></sup> is certainly original, because the word λέβης, ‘cauldron’, the first in the list in
 LXX<sup><small>B,Ant</small></sup>, mostly represents Heb. <span dir="rtl">סיר</span>.[^3] 
 In addition to 1 Sam 2:14, λέβης only once seems to be the counterpart of MT’s <span dir="rtl">כִּיּוֹר</span> , namely in 1 Kgs 7:40 (3 Kgdms 7:26). According to <i>BHS</i>, however, the reading <span dir="rtl">הַכִּיֹּרוֹת</span>
 in 1 Kgs 7:40 is incorrect and should be <span dir="rtl">הַסִּירוֹת</span>
@@ -90,9 +94,10 @@ However, because MT’s reading of <span dir="rtl">קַּלַּחַת</span> its
 
 <!--NOONAN!-->
 
-<b>A.1</b> <i>Egyptian</i>: Thomas Lambdin and Maximilian Ellenbogen 	regard <span dir="rtl">קַלַּחַת</span> as a loan from Egyptian <i>qrḥt</i>, ‘earthen pot’ 
-(<i>WÄS</i>, Bd. 5, 62-3; Hannig, 864).[^9] 
-James Hoch (<i>SWET</i>, 331-32), however, is of the opinion that Egyptian <i>krḥt</i>, a type of basket for grapes or flowers, as well as Coptic <i>calaht</i>, a pot (Crum, <i>CD</i> 813-14), are loans from the Canaanite word <i>qlḥt</i>. Hoch’s suggestion is unlikely, however, and the Coptic word is better derived from Egyptian <i>qrḥt</i>. The latter is a rather general term for earthen-ware (Vachala 1992:109–11), but the vessel could also be made of metals like silver, gold, or bronze. The Coptic word denotes a blackened cooking pot and serves as a rendering of κύθρα/χύτρα in 1 Sam 2:14 and Mic 3:3. An Egyptian goddess bearing the name <i>qrḥt</i> is attested, but it is unclear whether she had anything to do with the vessel.
+<b>A.1</b> <i>Egyptian</i>: Thomas Lambdin and Maximilian Ellenbogen regard <span dir="rtl">קַלַּחַת</span> as a loanword based on the relatively frequent Egyptian noun <i>qrḥ.t</i>, ‘pot’ 
+(<i>WÄS</i>, Bd. 5, 62-3; Hannig, 864), as does Noonan (2019:192-93).[^9] 
+James Hoch (<i>SWET</i>, 331-32), however, is of the opinion that Egyptian <i>krḥt</i>, a relatively rare term for a type of basket for grapes or flowers, as well as Coptic <i>calaht</i>, a pot (Crum, <i>CD</i> 813-14), are loans from the Canaanite word <i>qlḥ/ḫt</i>. Hoch’s suggestion is unlikely, however, and the Coptic word is better derived from Egyptian <i>qrḥ.t</i>. 
+Egyptian <i>qrḥ.t</i> is a rather general term for earthen-ware (Vachala 1992:109–11), but the vessel could also be made of metals like silver, gold, or bronze. The Coptic word denotes a blackened cooking pot and serves as a rendering of κύθρα/χύτρα in 1 Sam 2:14 and Mic 3:3. An Egyptian serpentlike goddess bearing the name <i>Qrḥ.t</i> is attested, but it is dubious whether she had anything to do with the vessel.
 
 <!--Zie Tsumura p. 153 (scan)-->
 
@@ -100,7 +105,8 @@ James Hoch (<i>SWET</i>, 331-32), however, is of the opinion that Egyptian <i>kr
 
 <b>A.2</b> <i>Akkadian</i>: 
 If <i>qlḥ(t)</i> was the original form, a 
-further cognate might be the Assyrian vessel <i>qulliu</i>, plural <i>qulliātu</i>, a type of bowl or pot in which food was prepared and/or served. Sometimes it appears to be made of clay, but more often of bronze (<i>CAD</i> Q: 297-98; 
+further cognate might be the Assyrian vessel <i>qulliu</i>, 
+plural <i>qulliātu</i>, a type of bowl or pot in which food was prepared and/or served. Sometimes it appears to be made of clay, but more often of bronze (<i>CAD</i> Q: 297-98; 
 Salonen, <i>Hausgeräte</i>, 2:110-11). It is hardly a jar (cf. <i>AHw</i>, 
 926: ‘ein Ton- od Bronzekrug’), in contrast to Heb. 
 <span dir="rtl">קולית</span>, 
@@ -109,7 +115,7 @@ and Arab. <i>qillah</i> which all
 denote a type of jar or pitcher, not a cooking pot.	
 
 <b>A.3</b> <i>Ugaritic</i>: 
-Another cognate appears to be Ugaritic CHECK <i>qlḫt</i>, attested in <i>KTU</i> 5.22:16. This is a list of seemingly unconnected words and names. Apparently the tablet is a scribal exercise. The circumstance that the 
+Another cognate appears to be Ugaritic <i>qlḫt</i>, attested in <i>KTU</i> 5.22:16. This is a list of seemingly unconnected words and names. Apparently the tablet is a scribal exercise. The circumstance that the 
 preceding two entries have to do with the hand-mill and the following entry is <i>qmḫ</i>, ‘flour’, suggests that the pot was regularly used for recipes containing flour. However, the scribe was very inexperienced and often confused the <i>ḥ</i> that was dictated to him with <i>ḫ</i> (for example in <i>qmḫ</i> = <i>qmḥ</i>; cf. Dietrich <i>et al.</i> 1975:166). Therefore, it is possible that the original Ugaritic form was <i>qlḥt</i>, which in turn might suggest a connection with the Ugaritic divine name <i>qlḥ</i>.[^10] 
 
 [^10]: De Moor 1970a:225; De Moor 1970b:317; for parallels, cf. Haas 1994:520-38. 
