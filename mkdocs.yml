@@ -15,7 +15,8 @@ nav:
                 - אוּרִים וְתֻמִּים - Urim Thummim: words/2urim_wthummim.md
                 - אָזֵן - equipment: words/2azen.md
                 - אַח - brazier: words/2ach.md
-                - אָלָה - oath: words/2amah.md
+                - אלה - to swear: words/2-l-h_1.md
+                - אָלָה - oath: words/2alah.md
                 - אָמָה - female servant: words/2amah.md
                 - אָמֹץ - reddish-white: words/2amots.md
                 - אַמְתַּחַת - sack: words/2amthachath.md
@@ -23,6 +24,7 @@ nav:
                 - אַרְגַּז - box: words/2argaz.md
                 - אַרְגָּמָן - bright purple: words/2argaman.md
                 - ארר - to curse: words/2-r-r.md
+                - אֲרָרָה - curse: words/2ararah.md
             - ב:
                 - בַּד - pole: words/bad_2.md
                 - בֶּקַע - beka: words/beqa3.md
@@ -30,6 +32,7 @@ nav:
                 - בָּרֹד - speckled: words/barod.md
                 - בְּרִית - covenant: words/brith.md
                 - ברך - to bless: words/b-r-k_2.md
+                - בֶּרֶךְ - blessing: words/berek_2.md
                 - בְּרָכָה - blessing: words/brakah.md
             - ג:
                 - גְּאוּלִים - redemption: words/g2ulim.md
@@ -48,6 +51,9 @@ nav:
                 - וָו - hook: words/waw.md
             - ז:
                 - זִיק - fiery missile: words/ziq.md
+                - זעם - to curse: words/z-3-m.md
+                - זַעַם - anger: words/za3am.md
+                - זְעָמָה - anger: words/z3amah.md
             - ח:
                 - חוּם - dark brown: words/chum.md
                 - חוּר - white: words/chur_1.md
@@ -61,6 +67,8 @@ nav:
                 - חֶסֶד - faithfulness: words/chesed.md
                 - חֶרֶט - burin: words/cheret.md
                 - חֹרִי - white: words/chori_1.md
+                - חרף - to curse: words/ch-r-p_2.md
+                - חֶרְפָּה - shame: words/cherpah.md
                 - חַשְׁמַן - amethyst ?: words/chashman.md
             - ט:
                 - טַבַּעַת - ring: words/tabba3at.md
@@ -92,6 +100,7 @@ nav:
                 - לַפִּּיד - cresset, torch: words/lappid.md
             - מ:
                 - מָאוֹר - light: words/ma2or.md
+                - מְאֵרָה - curse: words/m2erah.md
                 - מְגִלָּה - scroll: words/mgillah.md
                 - מוֹט - pole: words/mot.md
                 - מוֹשָׁעָה - deliverance: words/mosha3ah.md
@@ -111,9 +120,13 @@ nav:
                 - מֶשֶׁךְ - bag: words/meshek_1.md
                 - מִשְׁפְּתַיִם/שְׁפַתַּיִם - sack: words/mishpthayim.md
             - נ:
+                - נאץ - to despise: words/n-2-ts.md
+                - נְאָצָה - contempt: words/n2atsah.md
+                - נֶאָצָה - blasphemy: words/ne2atsah.md
                 - נָבִיא/נְבִיאָה - prophet(ess): words/nabi2.md
                 - נחם - to comfort: words/n-ch-m.md
                 - נִיר - lamp: words/nir_1.md
+                - נקב - to curse: words/n-q-b_2.md
                 - נָקֹד - speckled: words/naqod.md
                 - נֵר - lamp: words/ner_1.md
                 - נֶשֶׁר - bird of prey: words/nesher.md
@@ -161,6 +174,8 @@ nav:
                 - קַדְרוּת - darkness: words/qadruth.md
                 - קְדֹרַנִּית - darkly: words/qdorannith.md
                 - קַלַּחַת - stewpot: words/qallachath.md
+                - קלל - to curse: words/q-l-l.md
+                - קְלָלָה - curse: words/qlalah.md
                 - קֶסֶת - inkpot(?): words/qeseth.md
             - ר:
                 - רֹאֶה - seer: words/ro2eh.md
@@ -184,6 +199,7 @@ nav:
                 - שֹׁ֫קֶת - drinking-trough: words/shoqeth.md
                 - שַׁרְבִיט - sceptre: words/sharbit.md
             - ת:
+                - תַּאֲלָה - curse: words/tha2alah.md
                 - תְּבוּנָה - understanding: words/thbunah.md
                 - תּוֹעֵבָה - abomination: words/tho3ebah.md
                 - תְּכֵלֶת - bluish purple: words/thkeleth.md
