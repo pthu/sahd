@@ -670,7 +670,7 @@ def write_navigation(semantic_fields_dict, contributors_dict, editors_dict):
                                 try:
                                     text.append(f"                - {parts[0].strip()} - {parts[1].strip()}: words/{parts[2].strip()}.md\n")
                                 except IndexError:
-                                    print("Index error in lemmas.txt, with entry {}".format(parts))
+                                    print("Index error in lemmas_index.txt, with entry {}".format(parts))
                                     sys.exit(1)
             elif line.replace(" ", "").startswith("-Semanticfields:"):
                 for s_field in semantic_fields_dict:
