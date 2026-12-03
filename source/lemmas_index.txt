@@ -1,44 +1,23 @@
-# LEMMA INDEX
-# Hebrew word : English word : filename
-
-אאדם : to be red : 2-d-m 
-אָדֹם : red : 2adom  אֲדַמְדָּם : bright red : 2adamdamאַדְמוֹנִי : reddish-brown : 2admoni
-אוּרִים וְתֻמִּים : Urim Thummim : 2urim_wthummim
-
-אָזֵן : equipment : 2azen 
+# LEMMA INDEX# Hebrew word : English word : filenameאאדם : to be red : 2-d-m 
+אָדֹם : red : 2adom  אֲדַמְדָּם : bright red : 2adamdamאַדְמוֹנִי : reddish-brown : 2admoni
+אוּרִים וְתֻמִּים : Urim Thummim : 2urim_wthummim
+אָזֵן : equipment : 2azen 
 אַח : brazier : 2ach
+אלה : to swear : 2-l-h_1
+אָלָה : oath : 2alah
 
-
-to swear : 2-l-h_1
-
-
-אָלָה : oath : 2alah
-
-
-
 אָמָה :female servant : 2amah
-
-
 אָמֹץ : reddish-white : 2amots
-
-
-אלה : 
-אַמְתַּחַת : sack : 2amthachath
-
-אַרְגְּוָן : bright purple : 2argwan
-
-
-אַרְגַּז : box : 2argaz
-אַרְגָּמָן : bright purple : 2argaman
-ארר : to curse : 2-r-r
-אֲרָרָה : curse : 2ararah
-
-בבַּד : pole : bad_2
-בֶּקַע : beka : beqa3
-בָּרָד : hail : baradבָּרֹד : speckled : barod
-
-בְּרִית : covenant : brith
-
+אַמְתַּחַת : sack : 2amthachath
+אַרְגְּוָן : bright purple : 2argwan
+אַרְגַּז : box : 2argaz
+אַרְגָּמָן : bright purple : 2argaman
+ארר : to curse : 2-r-r
+אֲרָרָה : curse : 2ararah
+בבַּד : pole : bad_2
+בֶּקַע : beka : beqa3
+בָּרָד : hail : baradבָּרֹד : speckled : barod
+בְּרִית : covenant : brith
 ברך : to bless : b-r-k_2בֶּרֶךְ : blessing : berek_2
 בְּרָכָה : blessing: brakah 
 ג
