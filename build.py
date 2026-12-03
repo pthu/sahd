@@ -7,7 +7,7 @@ from time import sleep
 from subprocess import run, Popen
 import csv
 from datetime import datetime
-import re
+import re, sys
 
 SAHD_BASE = Path(".")
 
@@ -667,7 +667,11 @@ def write_navigation(semantic_fields_dict, contributors_dict, editors_dict):
                                     text.append(f"            - {letter}:\n")
                                     letter_written = True
                                 parts = entry.split(':')
-                                text.append(f"                - {parts[0].strip()} - {parts[1].strip()}: words/{parts[2].strip()}.md\n")
+                                try:
+                                    text.append(f"                - {parts[0].strip()} - {parts[1].strip()}: words/{parts[2].strip()}.md\n")
+                                except IndexError:
+                                    print("Index error in lemmas.txt, with entry {}".format(parts))
+                                    sys.exit(1)
             elif line.replace(" ", "").startswith("-Semanticfields:"):
                 for s_field in semantic_fields_dict:
                     text.append(f"            - {capitalize(s_field)}: semantic_fields/{s_field}.md\n")
