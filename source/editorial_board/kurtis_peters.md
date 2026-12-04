@@ -1,6 +1,6 @@
 # **Kurtis Peters**
 
-![kurtis peters](../photos/Kurtis_Peters.jpeg)  
+![kurtis peters](../photos/kurtis_peters.jpeg)  
 
 Mail: <a href="mailto:kurtis.peters@ubc.ca">kurtis.peters@ubc.ca</a>
 
