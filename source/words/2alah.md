@@ -19,7 +19,7 @@ shebanq_id:
 
 Grammatical type: noun fem.   
 Occurrences: 36 HB (14/13/9); 1x Sir; 
-9X Qum; 0x Inscr. (Total: 46)
+9x Qum; 0x Inscr. (Total: 46)
 
 
 * Torah: Gen 24:41 (2x); 26:28; Lev 5:1; Num 5:21 (2x), 23, 27; Deut 29:11, 13, 18, 19, 20; 30:7;
@@ -93,12 +93,11 @@ Sir 41:19<sup><small>Mas</small></sup> seems to be represented by ἀπὸ α�
 
 * <span dir="rtl">ܗܠܝܢ</span>, ‘these’ (<span dir="rtl">אלה</span> interpreted as <span dir="rtl">אֵלֶּה</span>): Jer 23:10; Job 31:30; apparently also Isa 24:6; 
 * <span dir="rtl">ܝܡܐ</span> <i>peal</i>, ‘to swear’: 1 Kgs 8:31 (2nd); 2 Chron 6:22 (2nd);  
-* <span dir="rtl">ܠܘܛܬܐ</span> (<i>lawṭṯā</i>), ‘curse’: Num 5:21 (2x), 23, 27; 
-<!--in 21 2x mawmāṯā already used for שְׁבֻעָ֖ה
--->
-Deut 29:19, 20; 30:7; Jer 29:18 (change of order); Zech 5:3; Pss 10:7; 59:13; Dan 9:11; 2 Chron 34:24;  
+* <span dir="rtl">ܠܘܛܬܐ</span> (<i>lawṭṯā</i>), ‘curse’: Num 5:21 (2x), 23, 27; Deut 29:19, 20; 30:7; Jer 29:18 (change of order); Zech 5:3; Pss 10:7; 59:13; Dan 9:11; 2 Chron 34:24;  
 * <span dir="rtl">ܡܘܡܬܐ</span> (<i>mawmāṯā</i>), ‘oath’: Gen 24:41 (2x); 26:28; Lev 5:1; 
 Deut 29:11, 13, 18; 1 Kgs 8:31 (1st); Jer 42:18; 44:12; Ezek 16:59; 17:13, 16, 18, 19; Neh 10:30; 2 Chron 6:22 (1st); possibly also Prov 29:24, but  paraphrastic.
+<!--in Num 21 2x mawmāṯā already used for שְׁבֻעָ֖ה
+-->
 
 
 

@@ -25,7 +25,7 @@ Occurrences: 12x HB (3/4/5); 3x Sir;
 * Torah: Num 23:7, 8 (2x);
 * Nebiim: Isa 66:14; Mic 6:10; Zech 1:12; Mal 1:4;
 * Ketubim: Ps 7:12; Prov 22:14; 24:24; 25:23; Dan 11:30;
-* Sira: 3:16<sup>Ms, C</sup>; 40:29 B<sup>mg</sup>; 43:16 B<sup>mg</sup>;
+* Sira: 3:16<sup><small>C</small></sup>; 40:29<sup><small>Bmg</small></sup>; 43:16<sup><small>Bmg</small></sup>;
 * Qumran:  1QM 13:1, 4, 5; 1QS 2:7; 4Q280 (= 4QTohD<sup>b</sup>) 2:5; 4Q286 (= 4QBer<sup>a</sup>) 7 
 ii 1, 3, 4, 5, 8 (<span dir="rtl">עום</span>[<span dir="rtl">ז</span>); 4Q287 6:5 (<span dir="rtl">עומים</span>[<span dir="rtl">ז</span>); 4Q4Q525 21:2; 23:10.
 
@@ -37,41 +37,41 @@ Text doubtful:
 requires the alteration of one vowel (Watts 1987:361). Duhm suggests reading <span dir="rtl">זַעְמוֺ</span> ‘his wrath’ (Duhm <sup>5</sup>1968:485), and is followed in this by others 
 (<i>e.g.</i>, Westermann 1966:332; BHS).
 
-<b>A.2</b> At Sir 3:16<sup>Ms, C</sup> reads <span dir="rtl">זועם</span> but <sup>Ms, A</sup> 
-has <span dir="rtl">מכעיס</span> ‘provokes to anger’. The reading of <sup>Ms, A</sup> is preferred 
-by some (<i>e.g.</i>, Schirmann 1959-60:131), although the Pesh reads <i>lwṭ</i> ‘to curse’ and the 
+<b>A.2</b> At Sir 3:16<sup><small>C</small></sup> reads <span dir="rtl">זועם</span> but Ms<sup><small>A</small></sup>
+has <span dir="rtl">מכעיס</span>, ‘provokes to anger’. The reading of Ms<sup><small>A</small></sup> is preferred 
+by some (<i>e.g.</i>, Schirmann 1959-60:131), although the Pesh reads <i>lwṭ</i>, ‘to curse’, and the 
 Greek reads the passive of καταράομαι (perhaps having read <span dir="rtl">זעום</span>, motivated 
-by the impropriety of cursing God). Nevertheless, Skehan and Di Lella prefer <sup>Ms, A</sup>, 
-suggesting that the Greek derives from a transposition of the participles in the verse (since the Greek 
-continues with the verb παροργίζω) (Skehan and Di Lella 1987:154). In that case the Greek 
+by the impropriety of cursing God). Nevertheless, Skehan and Di Lella prefer Ms<sup><small>A</small></sup>, 
+suggesting that the Greek derives from a transposition of the participles in the verse, since the Greek 
+continues with the verb παροργίζω (Skehan and Di Lella 1987:154). In that case the Greek 
 καταράομαι would be translating the Heb. verb <span dir="rtl">קלל</span> <i>piel</i> (<i>cf</i>. Smend 
-1906:27), and the reading in <sup>Ms, C</sup>, mentioned only in passing by Skehan and Di Lella, 
+1906:27), and the reading in Ms<sup><small>C</small></sup>, mentioned only in passing by Skehan and Di Lella, 
 might be a later gloss on <span dir="rtl">מקלל</span>, although it could also be a variant for <span 
 dir="rtl">כעס</span>.
 
-<b>A.3</b> Ms B<sup>Mg</sup> at Sir 43:16 reads (in a marginal quotation of the 
-whole verse) <span dir="rtl">יזעים</span> ‘he makes indignant’, whereas <sup>Mas</sup> has the 
-<i>hiphil</i> <span dir="rtl">יניף</span> ‘he shakes’ (<i>cf</i>. Gk. σαλεύω). Btext does not include this 
-verse, but reads <span dir="rtl">יניף</span>in 43:17c where Mas has the more 
+<b>A.3</b> Ms<sup><small>Bmg</small></sup> at Sir 43:16 reads (in a marginal quotation of the 
+whole verse) <span dir="rtl">יזעים</span>, ‘he makes indignant’, whereas Ms<sup><small>Mas</small></sup> has the 
+<i>hiphil</i> <span dir="rtl">יניף</span>, ‘he shakes’ (<i>cf</i>. Gk. σαλεύω). The main text of Ms<sup><small>B</small></sup> does not include this 
+verse, but reads <span dir="rtl">יניף</span>in 43:17c where Ms<sup><small>Mas</small></sup> has the more 
 probable <span dir="rtl">יפרח</span>. This would be a second occurrence of <span 
 dir="rtl">זָעַם</span> in the <i>hiphil</i> in Sir (see B.2), but with the direct object being <span dir="rtl">הרים</span> ‘mountains’, the sense ‘to shake’ (<i>i.e.</i>, verb <span dir="rtl">נוף</span>) would be 
 preferable unless the passage is metaphorical. In the light of the Greek and of the fact that the direct 
 object is <span dir="rtl">הרים</span>, and owing to the absence of a <i>hiphil</i> of <span dir="rtl">זָעַם</span> outside of Sir, suggestions have been made to emend the verb. Segal, for example, 
-proposes emending to <span dir="rtl">יויע</span> from <span dir="rtl">זוע</span> ‘to move’ or to 
+proposes emending to <span dir="rtl">יויע</span> from <span dir="rtl">זוע</span>, ‘to move’, or to 
 <span dir="rtl">זעים</span> (Segal <sup>2</sup>1958:297), following Smend, who argues that the 
 form <span dir="rtl">יזעים</span> has arisen from a blending of <span dir="rtl">יויע</span> 
 (<i>cf</i>. 48:12) and <span dir="rtl">זעים</span> (Smend 1906:406). Dihi, by contrast, argues that 
 no emendation is necessary. He proposes that the meaning of the <i>hiphil</i> of <span 
 dir="rtl">זעם</span> as ‘to cause to shake’ reflects a semantic development visible in the verb <span 
-dir="rtl">רָגַז</span> (Isa 13:13; Job 9:6) (Dihi 2000:60-62). Such a comparison of semantics is not 
+dir="rtl">רָגַז</span> (Isa 13:13; Job 9:6; see Dihi 2000:60-62). Such a comparison of semantics is not 
 exact and is unnecessary to account for the meaning of the <i>hiphil</i> (see further Exegesis A.12), which 
 can be interpreted in the context.
 
-The verb <span dir="rtl">יזעים</span> in Mas is in parallelism with <span dir="rtl">יהיל</span> ‘to cause to be in anguish’ (with direct object <span dir="rtl">אֶרֶץ</span>), a 
+The verb <span dir="rtl">יזעים</span> in Ms<sup><small>Mas</small></sup> is in parallelism with <span dir="rtl">יהיל</span>, ‘to cause to be in anguish’ (with direct object <span dir="rtl">אֶרֶץ</span>), a 
 metaphorical use that suggests the <i>hiphil</i> of <span dir="rtl">זעם</span> should also be understood 
 metaphorically. This would account for the choice of the <i>hiphil</i> of <span dir="rtl">זָעַם</span> in 
-B<sup>mg</sup> (<i>cf</i>. the unique occurrence of the <i>hiphil</i> of <span dir="rtl">חרף</span> in 
-the following stich in Mas). It is not possible to decide what might have been the 
+Ms<sup><small>Bmg</small></sup> (<i>cf</i>. the unique occurrence of the <i>hiphil</i> of <span dir="rtl">חרף</span> in 
+the following stich in Ms<sup><small>Mas</small></sup>). It is not possible to decide what might have been the 
 ‘original’ text of Sir here, but the intention of the <i>hiphil</i> form is clear (see Exegesis A.12).
 
 <b>A.4</b> The context of 4Q525 21:9 is too damaged to be certain whether the reading ]<span 
@@ -88,15 +88,15 @@ the expression be emended to read <span dir="rtl">זֹעֵם הוּא</span> �
 taking the word to be an occurrence of the noun <span dir="rtl">זַעַן</span>.
 
 <b>B.2</b> The form <span dir="rtl">מזעים</span> (the masc. sg. <i>hiphil</i> participle) may be found at Sir 
-40:29 in B<sup>mg</sup> (preceded by <span dir"rtl">יסור</span>), although Ben-Ḥayyim marks the 
+40:29 in Ms<sup><small>Bmg</small></sup> (preceded by <span dir"rtl">יסור</span>), although Ben-Ḥayyim marks the 
 <i>zayin</i> as a doubtful reading (Ben-Ḥayyim 1973:44) and Yadin reads it as <span 
-dir="rtl">מיעים</span> ‘innards’ (Yadin 1965:16), which he nevertheless suggests might be a copyist’s 
+dir="rtl">מיעים</span>, ‘innards’ (Yadin 1965:16), which he nevertheless suggests might be a copyist’s 
 error for <span dir="rtl">מזעים</span>. Beentjes publishes the reading as <span 
 dir="rtl">מזעים</span> (Beentjes 1997:71), and our own reading of the ms indicates that the stem of 
 the letter is not long enough for it certainly to be a <i>zayin</i>, but that the head of the letter is 
-typical of a <i>zayin</i> in the scribal hand of B<sup>mg</sup>. The text of ms <sup>B</sup> 
+typical of a <i>zayin</i> in the scribal hand of Ms<sup><small>Bmg</small></sup>. The text of Ms<sup><small>B</small></sup> 
 contains the reading <span dir="rtl">סור מעים</span>, which has then possibly been restored in 
-B<sup>mg</sup> to <span dir="rtl">יסור מזעים</span>, whilst Mas contains <span 
+Ms<sup><small>Bmg</small></sup> to <span dir="rtl">יסור מזעים</span>, whilst Ms<sup><small>Mas</small></sup> contains <span 
 dir="rtl">יסור מעים</span>, which at least confirms the reading of the verb <span 
 dir="rtl">יסור</span>. The LXX has φυλάξεται and the Pesh <i>m’ayyā’</i>. Either of the readings, 
 that with <span dir="rtl">מיעים</span> (‘it tortures [<span dir="rtl">יסור</span>] the innards of the 

@@ -3,7 +3,7 @@ word_english: bowl
 word_hebrew: צַלַּחַת  
 transcription: <i>ṣallàḥat</i>  
 title:    
-semantic_fields: utensils, food preparation    
+semantic_fields: utensils, food_preparation    
 contributors: margaretha_folmer  
 first_published: 2026-07-28  
 last_update:      

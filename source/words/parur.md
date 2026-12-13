@@ -3,7 +3,7 @@ word_english: pot
 word_hebrew: פָּרוּר  
 transcription: <i>pārūr</i>  
 title:    
-semantic_fields: utensils, food preparation    
+semantic_fields: utensils, food_preparation    
 contributors: paul_sanders  
 first_published: 2026-06-28  
 last_update:      

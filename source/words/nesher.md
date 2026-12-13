@@ -154,7 +154,7 @@ Jenson 2023:220).
 
 ## 2. Formal Characteristics
 
-<b>A.1</b> <span dir="rtl">נֶשֶׁר</span> is a <i>qatl</i> form (BL, 456 jʹ); cf. pausal <span dir="rtl">נֶשֶׁר</span> (Deut 28:49; Ezek 10:14; Job 39:27; Prov 30:17). According to Joüon and Muraoka, it may represent a noun with a primitive vowel, although this interpretation remains uncertain (Joüon-Muraoka, <i>GBH</i>, §88Ca).
+<b>A.1</b> <span dir="rtl">נֶשֶׁר</span> is a <i>qatl</i> form (BL, 456 jʹ); cf. pausal <span dir="rtl">נָשֶׁר</span> (Deut 28:49; Ezek 10:14; Job 39:27; Prov 30:17). According to Joüon and Muraoka, it may represent a noun with a primitive vowel, although this interpretation remains uncertain (Joüon-Muraoka, <i>GBH</i>, §88Ca).
 
 
 
@@ -195,13 +195,8 @@ In Lam 4:19,  <span dir="rtl">נֶשֶׁר</span> functions as the <i>nomen rege
 
 <b>A.4</b>  Comparative Usage
 
-In thirteen occurrences  <span dir="rtl">נֶשֶׁר</span> is preceded by the comparative particle
- <span dir="rtl">כְּ</span> (like, as): Deut 32:11; Isa 40:31; Jer 48:40; 49:16, 22; Hos 8:1;
-Obad 4; Mic 1:16; Hab 1:8; Job 9:26; 39:27; Ps 103:5; and Prov 23:5. In
-three additional instances it is preceded by the comparative  <span dir="rtl">מִן</span> (than):
-
-2 Sam 1:23; Jer 4:13; and Lam 4:19.
-
+In thirteen occurrences  <span dir="rtl">נֶשֶׁר</span> is preceded by the comparative particle <span dir="rtl">כְּ</span> (like, as): Deut 32:11; Isa 40:31; Jer 48:40; 49:16, 22; Hos 8:1; Obad 4; Mic 1:16; Hab 1:8; Job 9:26; 39:27; Ps 103:5; and Prov 23:5. 
+In three additional instances it is preceded by the comparative  <span dir="rtl">מִן</span> (than): 2 Sam 1:23; Jer 4:13; and Lam 4:19.
 The frequency of these comparative constructions is noteworthy. In
 sixteen of the twenty-eight occurrences of  <span dir="rtl">נֶשֶׁר</span>, either  <span dir="rtl">כְּ</span> or
 comparative  <span dir="rtl">מִן</span> is employed, indicating that the term is used
@@ -282,14 +277,15 @@ modifying or characterizing an action, quality, or state:
 ## 4. Ancient Versions 
 <a id="AV"></a>
 
-<b>a. Septuagint (LXX) and other Greek versions (αʹ, σʹ, θʹ)</b>:  
+<b>a. Septuagint (LXX) and other Greek versions (αʹ, σʹ, θʹ)</b>:[^0] 
+
+[^0]: The translations of the Greek are based on <i>LSJ</i>, <i>GELS</i>, and Passow 2004.  
 
 
--   ἀετός, ‘eagle’ (<i>LSJ</i>, 29; <i>GELS</i>, 12; Passow 2004:42): in all extant texts (Jer MT 48:40 = LXX 31:40;
-    Jer MT 49:16, 22 = LXX 30:16, 22; Prov MT 30:17, 19 = LXX 24:52,
-    54); <!--CHECK-->
-
--   γύψ, ‘vulture’ (<i>LSJ</i>, 364; <i>GELS</i>, 138; Passow 2004:580): Job 39:27; double translation; see A.2.
+* ἀετός, ‘eagle’: in virtually all instances (Jer
+49:16, 22 = 30:10<sup><small>LXX</small></sup>, 16<sup><small>LXX</small></sup>); 
+* γύψ, ‘vulture’: Job 39:27; double translation; see A.2;
+* omission: Jer 48:40 = 31:40<sup><small>LXX</small></sup>. 
 
 
 <b>A.1</b>  This translation is often explained as reflecting a higher esteem
@@ -336,21 +332,19 @@ both ‘eagle’ and ‘vulture’ to the single Hebrew term  <span dir="rtl">נ
 
 <b>b.  Peshitta (Pesh):</b>  
 
-* <span dir="rtl">ܢܶܫܪܳܐ</span> (<i>nešrā</i>), ‘eagle’, ‘vulture’, etc. (see Root and Comparative Material A.8): all instances except or Isa 40:31 (Bischofsberger 2023:186);
+* <span dir="rtl">ܢܶܫܪܳܐ</span> (<i>nešrā</i>), ‘eagle’, ‘vulture’, etc. (see Root and Comparative Material A.8): all instances except for Isa 40:31 (Bischofsberger 2023:186);
 * <span dir="rtl">ܝܘܢܐ</span> (<i>y?nā</i>), ‘dove’; Isa 40:31.
 
 
 <b>c. Targum (Tg):</b>  
 
--    <span dir="rtl">נִשְׁרָא</span>, usually translated as ‘eagle’: all the 26 instances in
-    BHeb.
+* <span dir="rtl">נִשְׁרָא</span>, ‘eagle’: all the instances.
 <!--CHECK-->
 
 
 <b>d.  Vulgate (Vg):</b>  
 
--   <i>aquila</i>, ‘eagle’ (<i>OLD</i>, 158): all instances (Ps 103:5 MT = Ps 102:5 Vg; Dan
-    4:30 MT = Dan 4:33 Vg).
+* <i>aquila</i>, ‘eagle’ (<i>OLD</i>, 158): all instances (Ps 103:5 MT = Ps 102:5 Vg; Dan 4:30 MT = Dan 4:33 Vg).
 <!--CHECK-->
 
 
@@ -2474,7 +2468,7 @@ and certain eagles.
 ## 7. Conclusion
 
 The evidence from the verbal root, syntagmatics and comparative material
-indicates that the term was associated with an animal characterized by
+indicates that the term <span dir="rtl">נֶשֶׁר</span> was associated with an animal characterized by
 strength and destructive power. This is reflected in the meaning of the
 verbal root, ‘to tear to pieces’, which conveys notions of force and
 ferocity. As a noun, the term is attested with the meanings ’vulture’

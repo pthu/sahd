@@ -3,7 +3,7 @@ word_english: washing-tub
 word_hebrew: כִּיּוֹר  
 transcription: <i>kiyyōr</i>  
 title: washing-tub, cooking vessel   
-semantic_fields: utensils, food preparation    
+semantic_fields: utensils, food_preparation    
 contributors: paul_sanders  
 first_published: 2026-06-08  
 last_update:      
